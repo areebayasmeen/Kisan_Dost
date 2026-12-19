@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cotton",
+    "name": "Cotton",
+    "nameUr": "کپاس",
+    "scientificName": "Gossypium hirsutum",
+    "season": "Kharif",
+    "seasonUr": "خریف",
+    "accent": "#C98A3D",
+    "image": "/images/crop-cotton.jpg"
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "nameUr": "گندم",
+    "scientificName": "Triticum aestivum",
+    "season": "Rabi",
+    "seasonUr": "ربیع",
+    "accent": "#D6A934",
+    "image": "/images/crop-wheat.jpg"
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "nameUr": "چاول",
+    "scientificName": "Oryza sativa",
+    "season": "Kharif",
+    "seasonUr": "خریف",
+    "accent": "#4E9C61",
+    "image": "/images/crop-rice.jpg"
+  }
+]

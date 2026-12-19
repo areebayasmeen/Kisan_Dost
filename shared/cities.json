@@ -1,0 +1,92 @@
+[
+  {
+    "id": "multan",
+    "name": "Multan",
+    "nameUr": "ملتان",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 30.1575,
+    "lon": 71.5249
+  },
+  {
+    "id": "faisalabad",
+    "name": "Faisalabad",
+    "nameUr": "فیصل آباد",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 31.4504,
+    "lon": 73.135
+  },
+  {
+    "id": "lahore",
+    "name": "Lahore",
+    "nameUr": "لاہور",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 31.5204,
+    "lon": 74.3587
+  },
+  {
+    "id": "bahawalpur",
+    "name": "Bahawalpur",
+    "nameUr": "بہاولپور",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 29.3956,
+    "lon": 71.6836
+  },
+  {
+    "id": "sargodha",
+    "name": "Sargodha",
+    "nameUr": "سرگودھا",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 32.0836,
+    "lon": 72.6711
+  },
+  {
+    "id": "vehari",
+    "name": "Vehari",
+    "nameUr": "وہاڑی",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 30.0442,
+    "lon": 72.3442
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "nameUr": "حیدرآباد",
+    "province": "Sindh",
+    "provinceUr": "سندھ",
+    "lat": 25.396,
+    "lon": 68.3578
+  },
+  {
+    "id": "sukkur",
+    "name": "Sukkur",
+    "nameUr": "سکھر",
+    "province": "Sindh",
+    "provinceUr": "سندھ",
+    "lat": 27.7052,
+    "lon": 68.8574
+  },
+  {
+    "id": "rawalpindi",
+    "name": "Rawalpindi",
+    "nameUr": "راولپنڈی",
+    "province": "Punjab",
+    "provinceUr": "پنجاب",
+    "lat": 33.5651,
+    "lon": 73.0169
+  },
+  {
+    "id": "peshawar",
+    "name": "Peshawar",
+    "nameUr": "پشاور",
+    "province": "Khyber Pakhtunkhwa",
+    "provinceUr": "خیبر پختونخوا",
+    "lat": 34.0151,
+    "lon": 71.5249
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "diseases": [
+    {
+      "id": "wheat_black_point",
+      "crop": "wheat",
+      "label": "BlackPoint",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Black Point", "ur": "بلیک پوائنٹ (کالا نقطہ)" },
+      "summary": {
+        "en": "A fungal discolouration at the grain tip that lowers grain quality, especially when harvest is delayed or the crop stays wet.",
+        "ur": "یہ فنگس سے دانے کے سرے پر ہونے والی سیاہی ہے جو دانے کا معیار کم کرتی ہے، خاص طور پر جب کٹائی میں دیر ہو یا فصل گیلے موسم میں رہے۔"
+      },
+      "symptoms": {
+        "en": ["Dark brown or black point at the grain tip", "Discoloured kernels in the harvested sample", "Often worse in humid or late-harvested fields"],
+        "ur": ["دانے کے سرے پر گہرا بھورا یا کالا نقطہ", "کٹائی کے نمونے میں دانے کا رنگ بگڑا ہوا", "زیادہ نمی یا دیر سے کٹائی والے کھیتوں میں زیادہ"]
+      },
+      "treatment": {
+        "en": ["Harvest at the right maturity and dry grain quickly", "Separate discoloured grain from the clean lot", "Avoid late irrigation close to harvest"],
+        "ur": ["صحیح پکنے پر کٹائی کریں اور دانے جلد خشک کریں", "رنگ بگڑے دانوں کو صاف دانوں سے الگ کریں", "کٹائی کے قریب دیر سے آبپاشی نہ کریں"]
+      },
+      "prevention": {
+        "en": ["Use certified, treated seed", "Rotate wheat with a non-cereal crop", "Keep harvested grain dry and store it in a dry place"],
+        "ur": ["تصدیق شدہ اور علاج شدہ بیج استعمال کریں", "گندم کے بعد غیر اناج فصل لگائیں", "کٹائی کے بعد دانے خشک رکھیں اور خشک جگہ پر محفوظ کریں"]
+      },
+      "voice": {
+        "en": "Black point was detected. Harvest on time, dry the grain quickly, and keep discoloured grain separate from the clean lot.",
+        "ur": "بلیک پوائنٹ کی علامت ملی ہے۔ وقت پر کٹائی کریں، دانے جلد خشک کریں، اور رنگ بگڑے دانوں کو صاف دانوں سے الگ رکھیں۔"
+      }
+    },
+    {
+      "id": "wheat_fusarium_foot_rot",
+      "crop": "wheat",
+      "label": "FusariumFootRot",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Fusarium Foot Rot", "ur": "فیوزیریم فٹ روٹ (جڑ کا گلنا)" },
+      "summary": {
+        "en": "A seed- and soil-borne fungus that rots the base of the stem, causing weak, pale plants and white heads.",
+        "ur": "یہ بیج اور مٹی سے پھیلنے والی فنگس ہے جو تنے کی بنیاد کو گلتی ہے جس سے پودے کمزور، ہلکے اور بالیاں سفید رہ جاتی ہیں۔"
+      },
+      "symptoms": {
+        "en": ["Brown or black rot at the stem base and roots", "Stunted, pale plants in patches", "White, empty heads that ripen early"],
+        "ur": ["تنے کی بنیاد اور جڑوں پر بھورا یا کالا گلنا", "کھیت میں حصوں کے حصے چھوٹے اور ہلکے پودے", "جلدی پکنے والی سفید، خالی بالیاں"]
+      },
+      "treatment": {
+        "en": ["Remove and destroy severely infected plants", "Avoid waterlogging and improve field drainage", "Use a seed treatment fungicide recommended for foot rot before the next sowing"],
+        "ur": ["زیادہ متاثرہ پودے نکال کر تلف کریں", "کھیت میں پانی جمع نہ ہونے دیں اور نکاسی بہتر کریں", "اگلی بوائی سے پہلے فٹ روٹ کے لیے تجویز کردہ بیج کا فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Rotate wheat with a non-cereal crop for at least one season", "Use certified, disease-free seed", "Avoid sowing too deep and avoid waterlogging"],
+        "ur": ["کم از کم ایک سیزن کے لیے گندم کے بعد غیر اناج فصل لگائیں", "تصدیق شدہ اور بیماری سے پاک بیج استعمال کریں", "بہت گہرا نہ بوئیں اور کھیت میں پانی جمع نہ ہونے دیں"]
+      },
+      "voice": {
+        "en": "Fusarium foot rot was detected. Remove badly infected plants, improve drainage, and use a recommended seed treatment before the next sowing.",
+        "ur": "فیوزیریم فٹ روٹ کی علامت ملی ہے۔ زیادہ متاثرہ پودے نکالیں، نکاسی بہتر کریں، اور اگلی بوائی سے پہلے تجویز کردہ بیج کا علاج کریں۔"
+      }
+    },
+    {
+      "id": "wheat_healthy",
+      "crop": "wheat",
+      "label": "HealthyLeaf",
+      "severity": "none",
+      "isHealthy": true,
+      "name": { "en": "Healthy wheat leaf", "ur": "صحت مند گندم کا پتہ" },
+      "summary": {
+        "en": "No disease pattern was detected. The wheat leaf looks healthy in this image.",
+        "ur": "اس تصویر میں بیماری کا کوئی نشان نہیں ملا۔ گندم کا پتہ صحت مند لگتا ہے۔"
+      },
+      "symptoms": {
+        "en": ["Even green colour", "No spots or yellow stripes", "Normal upright leaf growth"],
+        "ur": ["یکساں سبز رنگ", "دھبے یا پیلے نشان نہیں", "پتوں کی بڑھوتری معمول کے مطابق"]
+      },
+      "treatment": {
+        "en": ["No treatment needed right now", "Maintain balanced fertiliser and timely irrigation", "Keep scouting for yellow rust and aphids"],
+        "ur": ["اس وقت کسی دوا کی ضرورت نہیں", "متوازن کھاد اور بروقت آبپاشی جاری رکھیں", "پیلے رسٹ اور تیلے کی جانچ جاری رکھیں"]
+      },
+      "prevention": {
+        "en": ["Scout the field twice a week", "Avoid excess nitrogen and late sowing", "Use certified seed and keep field edges clean"],
+        "ur": ["ہفتے میں دو بار کھیت کا معائنہ کریں", "زیادہ نائٹروجن اور دیر سے بوائی سے بچیں", "تصدیق شدہ بیج استعمال کریں اور کھیت کے کنارے صاف رکھیں"]
+      },
+      "voice": {
+        "en": "The wheat leaf looks healthy. Keep balanced fertiliser and irrigation, and scout for yellow rust and aphids twice a week.",
+        "ur": "گندم کا پتہ صحت مند لگتا ہے۔ متوازن کھاد اور آبپاشی جاری رکھیں، اور ہفتے میں دو بار پیلے رسٹ اور تیلے کی جانچ کریں۔"
+      }
+    },
+    {
+      "id": "wheat_leaf_blight",
+      "crop": "wheat",
+      "label": "LeafBlight",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Wheat Leaf Blight", "ur": "گندم کے پتوں کا جھلساؤ" },
+      "summary": {
+        "en": "A fungal disease that causes spreading brown lesions on wheat leaves, reducing the green area that makes grain.",
+        "ur": "یہ فنگس بیماری گندم کے پتوں پر پھیلتے بھورے دھبے بناتی ہے جس سے دانہ بنانے والا سبز رقبہ کم ہو جاتا ہے۔"
+      },
+      "symptoms": {
+        "en": ["Brown oval or irregular lesions", "Yellowing around the spots", "Leaves dry from the tip downwards"],
+        "ur": ["بھورے بیضوی یا بے ترتیب دھبے", "دھبوں کے گرد پیلاہٹ", "پتے سرے سے نیچے کی طرف خشک ہوتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Remove badly affected leaves and volunteer plants", "Avoid excess nitrogen and maintain balanced nutrition", "If lesions are increasing fast, use a recommended fungicide as per label"],
+        "ur": ["زیادہ متاثرہ پتے اور خود رو پودے ہٹائیں", "اضافی نائٹروجن سے بچیں اور متوازن غذائیت رکھیں", "اگر دھبے تیزی سے بڑھ رہے ہوں تو لیبل کے مطابق تجویز کردہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Grow tolerant varieties recommended for your area", "Rotate crops and manage stubble", "Avoid late sowing and dense stands"],
+        "ur": ["اپنے علاقے کی برداشت رکھنے والی اقسام لگائیں", "فصل تبدیل کریں اور باقیات کا انتظام کریں", "دیر سے بوائی اور گھنی فصل سے بچیں"]
+      },
+      "voice": {
+        "en": "Wheat leaf blight was detected. Remove badly affected leaves, avoid excess nitrogen, and use a recommended fungicide if the spots are spreading quickly.",
+        "ur": "گندم کے پتوں کا جھلساؤ نظر آیا ہے۔ زیادہ متاثرہ پتے ہٹائیں، اضافی نائٹروجن سے بچیں، اور اگر دھبے تیزی سے پھیلیں تو تجویز کردہ فنگسائڈ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "wheat_blast",
+      "crop": "wheat",
+      "label": "WheatBlast",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Wheat Blast", "ur": "گندم کا بلاسٹ" },
+      "summary": {
+        "en": "A serious fungal disease that can bleach the head and cause large yield losses. Early detection and quick action matter.",
+        "ur": "یہ سنگین فنگس بیماری بالی کو سفید کر سکتی ہے اور پیداوار کو بھاری نقصان پہنچا سکتی ہے۔ اس لیے جلد پتہ لگانا اور فوری اقدام ضروری ہے۔"
+      },
+      "symptoms": {
+        "en": ["Dark grey or brown lesions on leaves", "Bleached white heads with shrivelled grain", "Dark discolouration at the base of the head"],
+        "ur": ["پتوں پر گہرے سرمئی یا بھورے دھبے", "سفید ہو چکی بالیاں جن میں دانہ سوکھا ہو", "بالی کی بنیاد پر گہری سیاہی"]
+      },
+      "treatment": {
+        "en": ["Remove and destroy infected heads and crop residue", "Avoid excess nitrogen and dense canopy", "Apply a recommended fungicide immediately if blast is confirmed in your area"],
+        "ur": ["متاثرہ بالیاں اور فصل کی باقیات نکال کر تلف کریں", "اضافی نائٹروجن اور گھنی فصل سے بچیں", "اگر آپ کے علاقے میں بلاسٹ کی تصدیق ہو تو فوراً تجویز کردہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Use certified seed and blast-tolerant varieties", "Do not save seed from an infected field", "Avoid late sowing and keep the field free of volunteer wheat"],
+        "ur": ["تصدیق شدہ بیج اور بلاسٹ برداشت کرنے والی اقسام استعمال کریں", "متاثرہ کھیت سے بیج محفوظ نہ کریں", "دیر سے بوائی سے بچیں اور کھیت کو خود رو گندم سے پاک رکھیں"]
+      },
+      "voice": {
+        "en": "Wheat blast may be present. Remove infected heads and residue, avoid excess nitrogen, and contact your agriculture officer immediately for an approved fungicide.",
+        "ur": "گندم کے بلاسٹ کا امکان ہے۔ متاثرہ بالیاں اور باقیات ہٹائیں، اضافی نائٹروجن سے بچیں، اور منظور شدہ فنگسائڈ کے لیے فوراً زراعت افسر سے رابطہ کریں۔"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "kisan-dost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kisan Dost — an AI-powered crop doctor, mandi board and weather companion for farmers.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n ML,API,WEB -c green,cyan,yellow \"npm:dev:ml\" \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:ml": "cd ml && python app.py",
+    "dev:server": "npm run dev -w @kisan-dost/server",
+    "dev:client": "npm run dev -w @kisan-dost/client",
+    "build": "npm run build -w @kisan-dost/server && npm run build -w @kisan-dost/client",
+    "start": "npm run start -w @kisan-dost/server",
+    "preview": "npm run preview -w @kisan-dost/client",
+    "check": "npm run check -w @kisan-dost/server && npm run check -w @kisan-dost/client",
+    "setup:ml": "python -m pip install -r ml/requirements.txt",
+    "warm:models": "cd ml && python warm_models.py",
+    "smoke": "node tools/smoke-test.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

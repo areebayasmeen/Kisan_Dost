@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds
+client/dist/
+server/dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+ml/.cache/
+ml/.pytest_cache/
+
+# Local environment and runtime data
+.env
+.env.*
+!.env.example
+.npm-cache/
+.tmp/
+*.log
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,205 @@
+{
+  "version": "1.0",
+  "disclaimer": {
+    "en": "This guidance is for initial screening only. Confirm serious outbreaks with your local agriculture extension officer and always follow product labels.",
+    "ur": "یہ معلومات صرف ابتدائی جانچ کے لیے ہیں۔ سنگین مسئلے کی تصدیق اپنے مقامی زراعت افسر سے کریں اور ہر دوا کے لیبل کی ہدایات پر عمل کریں۔"
+  },
+  "diseases": [
+    {
+      "id": "cotton_bacterial_blight",
+      "crop": "cotton",
+      "label": "Bacterial Blight",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Bacterial Blight", "ur": "بیکٹیریل بلائٹ" },
+      "summary": {
+        "en": "A bacterial infection that causes angular water-soaked spots on leaves and can spread quickly in warm, humid weather.",
+        "ur": "یہ بیکٹیریا سے ہونے والی بیماری ہے جس میں پتوں پر کونوں والے پانی سے بھرے دھبے بنتے ہیں۔ گرم اور مرطوب موسم میں یہ تیزی سے پھیلتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Angular yellow-brown spots between leaf veins", "Spots darken and leaves may wilt", "Lesions can appear on bolls and stems"],
+        "ur": ["پتوں کی رگوں کے درمیان کونوں والے پیلے بھورے دھبے", "دھبے گہرے ہو جاتے ہیں اور پتے مرجھا سکتے ہیں", "ٹینڈوں اور تنوں پر بھی نشان بن سکتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Remove and destroy badly infected leaves and plants", "Stop overhead irrigation and avoid working in wet fields", "For severe spread, use a copper-based bactericide approved by your local agriculture office"],
+        "ur": ["زیادہ متاثرہ پتے اور پودے نکال کر تلف کریں", "اوپر سے پانی دینا بند کریں اور گیلے کھیت میں کام نہ کریں", "اگر بیماری زیادہ پھیل رہی ہو تو مقامی زراعت دفتر سے منظور شدہ تانبے والی بیکٹیریائی دوا استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Use certified, disease-free seed", "Keep plant spacing so leaves dry quickly", "Rotate cotton with a non-host crop and clean crop residue"],
+        "ur": ["تصدیق شدہ اور بیماری سے پاک بیج استعمال کریں", "پودوں کے درمیان مناسب فاصلہ رکھیں تاکہ پتے جلدی خشک ہوں", "کپاس کے بعد مختلف فصل لگائیں اور فصل کی باقیات صاف کریں"]
+      },
+      "voice": {
+        "en": "Bacterial blight was detected. Remove badly infected leaves, avoid overhead watering, and contact your agriculture office for an approved copper-based spray.",
+        "ur": "بیکٹیریل بلائٹ کی علامت ملی ہے۔ زیادہ متاثرہ پتے نکال دیں، اوپر سے پانی نہ دیں، اور منظور شدہ تانبے والی دوا کے لیے زراعت دفتر سے رابطہ کریں۔"
+      }
+    },
+    {
+      "id": "cotton_curl_virus",
+      "crop": "cotton",
+      "label": "Curl Virus",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Cotton Leaf Curl Virus", "ur": "کپاس کا مروڑا وائرس" },
+      "summary": {
+        "en": "A whitefly-spread virus that curls leaves upward and can severely reduce boll formation.",
+        "ur": "یہ وائرس سفید مکھی سے پھیلتا ہے۔ اس سے پتے اوپر کی طرف مڑ جاتے ہیں اور ٹینڈوں کی تعداد بہت کم ہو سکتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Upward curling and cupping of leaves", "Thick, dark veins and stunted growth", "Small leaves with reduced bolls"],
+        "ur": ["پتے اوپر کی طرف مڑ کر پیالہ نما ہو جاتے ہیں", "رگیں موٹی اور گہری ہو جاتی ہیں، پودا بڑھنا رک جاتا ہے", "پتے چھوٹے رہ جاتے ہیں اور ٹینڈے کم بنتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Uproot and destroy plants with clear virus symptoms", "Control whitefly with yellow sticky traps and neem oil", "If whitefly pressure is high, use an approved insecticide as directed by local extension staff"],
+        "ur": ["واضح وائرس علامات والے پودے اکھاڑ کر تلف کریں", "سفید مکھی کی روک تھام کے لیے پیلے چپکنے والے ٹریپ اور نیم کا تیل استعمال کریں", "اگر سفید مکھی زیادہ ہو تو مقامی زراعت افسر کی ہدایت پر منظور شدہ کیڑے مار دوا استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Plant tolerant or resistant cotton varieties", "Monitor whitefly on the underside of leaves twice a week", "Avoid planting cotton near older infected cotton fields"],
+        "ur": ["مزاحمتی یا برداشت رکھنے والی کپاس کی اقسام لگائیں", "ہفتے میں دو بار پتوں کے نیچے سفید مکھی کی جانچ کریں", "پرانی متاثرہ کپاس کے کھیتوں کے قریب نئی کپاس نہ لگائیں"]
+      },
+      "voice": {
+        "en": "Cotton leaf curl virus was detected. The virus is spread by whitefly, so remove badly affected plants and manage whitefly with sticky traps and neem oil.",
+        "ur": "کپاس کا مروڑا وائرس نظر آیا ہے۔ یہ سفید مکھی سے پھیلتا ہے، اس لیے زیادہ متاثرہ پودے نکالیں اور پیلے ٹریپ اور نیم کے تیل سے سفید مکھی کو کنٹرول کریں۔"
+      }
+    },
+    {
+      "id": "cotton_healthy",
+      "crop": "cotton",
+      "label": "Healthy Leaf",
+      "severity": "none",
+      "isHealthy": true,
+      "name": { "en": "Healthy cotton leaf", "ur": "صحت مند کپاس کا پتہ" },
+      "summary": {
+        "en": "No disease pattern was detected in this leaf. Keep scouting regularly, especially after rain.",
+        "ur": "اس پتے میں بیماری کا کوئی واضح نشان نہیں ملا۔ خاص طور پر بارش کے بعد کھیت کا باقاعدہ معائنہ جاری رکھیں۔"
+      },
+      "symptoms": {
+        "en": ["Even green colour", "No spreading lesions or curling", "Normal leaf size and growth"],
+        "ur": ["یکساں سبز رنگ", "پھیلتے ہوئے دھبے یا مروڑ نہیں", "پتے کا سائز اور بڑھوتری معمول پر ہے"]
+      },
+      "treatment": {
+        "en": ["No treatment needed right now", "Continue normal irrigation and balanced fertiliser", "Re-check leaves every few days"],
+        "ur": ["اس وقت کسی دوا کی ضرورت نہیں", "معمول کے مطابق پانی اور متوازن کھاد جاری رکھیں", "کچھ دن بعد پتے دوبارہ دیکھیں"]
+      },
+      "prevention": {
+        "en": ["Scout the field twice a week", "Keep yellow sticky traps for whitefly and jassids", "Avoid excess nitrogen, which attracts sucking pests"],
+        "ur": ["ہفتے میں دو بار کھیت کا معائنہ کریں", "سفید مکھی اور جیسڈز کے لیے پیلے چپکنے والے ٹریپ لگائیں", "نائٹروجن کی زیادہ مقدار سے بچیں کیونکہ یہ رس چوسنے والے کیڑوں کو متوجہ کرتی ہے"]
+      },
+      "voice": {
+        "en": "This cotton leaf looks healthy. Keep scouting the field twice a week and maintain balanced fertiliser and irrigation.",
+        "ur": "یہ کپاس کا پتہ صحت مند لگتا ہے۔ ہفتے میں دو بار کھیت کا معائنہ کریں اور متوازن کھاد اور پانی کا معمول جاری رکھیں۔"
+      }
+    },
+    {
+      "id": "cotton_herbicide_damage",
+      "crop": "cotton",
+      "label": "Herbicide Growth Damage",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Herbicide growth damage", "ur": "جڑی بوٹی مار دوا سے نقصان" },
+      "summary": {
+        "en": "Abnormal leaf shape or slowed growth may be caused by spray drift or a herbicide applied too close to the crop.",
+        "ur": "پتوں کی غیر معمولی شکل یا بڑھوتری میں کمی اسپرے کے بہاؤ یا فصل کے قریب جڑی بوٹی مار دوا کے استعمال سے ہو سکتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Strapped, twisted or narrow new leaves", "Growth points look damaged or stunted", "Symptoms often appear in patches or field edges"],
+        "ur": ["نئے پتے پتلی، مڑی ہوئی یا تنگ ہو جاتے ہیں", "بڑھوتری کے حصے خراب یا رکے ہوئے لگتے ہیں", "علامات اکثر کھیت کے کناروں یا حصوں میں نظر آتی ہیں"]
+      },
+      "treatment": {
+        "en": ["Stop further herbicide exposure and record the product used", "Light irrigation and a small nitrogen top-up can help recovery", "Consult an agriculture officer before applying any growth tonic"],
+        "ur": ["دوا کے مزید استعمال کو روکیں اور استعمال شدہ دوا کا نام نوٹ کریں", "ہلکی آبپاشی اور تھوڑی نائٹروجن بحالی میں مدد دے سکتی ہے", "کسی بھی گروتھ ٹانک سے پہلے زراعت افسر سے مشورہ کریں"]
+      },
+      "prevention": {
+        "en": ["Spray only on calm days to avoid drift", "Calibrate the sprayer and use the correct dose", "Keep a buffer between cotton and treated non-crop areas"],
+        "ur": ["تیز ہوا میں اسپرے نہ کریں تاکہ دوا دوسری جگہ نہ جائے", "اسپرے مشین کو درست کریں اور مقررہ مقدار استعمال کریں", "کپاس اور اسپرے والے غیر فصل علاقے کے درمیان فاصلہ رکھیں"]
+      },
+      "voice": {
+        "en": "The leaf may have herbicide damage. Stop further exposure, note the product used, and consult your agriculture officer before using any tonic.",
+        "ur": "پتے پر جڑی بوٹی مار دوا کے نقصان کے آثار ہیں۔ مزید اسپرے سے بچیں، استعمال شدہ دوا کا نام نوٹ کریں، اور کسی ٹانک سے پہلے زراعت افسر سے مشورہ کریں۔"
+      }
+    },
+    {
+      "id": "cotton_leaf_hopper_jassids",
+      "crop": "cotton",
+      "label": "Leaf Hopper Jassids",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Leafhopper (jassid) damage", "ur": "جیسڈز (پتہ ٹڈا) کا نقصان" },
+      "summary": {
+        "en": "Jassids suck sap from the underside of leaves, leaving yellow edges and curled, stunted growth.",
+        "ur": "جیسڈز پتوں کی نیچے والی سطح سے رس چوستے ہیں، جس سے پتوں کے کنارے پیلے اور بڑھوتری رکی ہوئی لگتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Yellowing around leaf edges, starting from older leaves", "Downward curling of leaf margins", "Tiny green hoppers on leaf undersides"],
+        "ur": ["پرانی پتوں سے شروع ہو کر کناروں پر پیلاہٹ", "پتے کے کنارے نیچے کی طرف مڑ جاتے ہیں", "پتوں کے نیچے چھوٹے سبز ٹڈے نظر آتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Spray neem oil on leaf undersides in the evening", "Use yellow sticky traps and conserve ladybirds and spiders", "If infestation is above threshold, use a recommended insecticide with extension guidance"],
+        "ur": ["شام کے وقت پتوں کے نیچے نیم کا تیل اسپرے کریں", "پیلے چپکنے والے ٹریپ لگائیں اور لیڈی برڈز اور مکڑیوں کو محفوظ رکھیں", "اگر کیڑا حد سے زیادہ ہو تو زراعت افسر کی ہدایت پر تجویز کردہ کیڑے مار دوا استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Check the underside of leaves weekly", "Avoid excess nitrogen and water stress", "Plant cotton on time and keep field edges weed-free"],
+        "ur": ["ہفتہ وار پتوں کے نیچے کی جانچ کریں", "زیادہ نائٹروجن اور پانی کی کمی سے بچیں", "کپاس بروقت لگائیں اور کھیت کے کناروں کو جڑی بوٹیوں سے صاف رکھیں"]
+      },
+      "voice": {
+        "en": "Jassid damage is likely. Check leaf undersides, spray neem oil in the evening, and use sticky traps before considering an insecticide.",
+        "ur": "جیسڈز کا نقصان لگتا ہے۔ پتوں کے نیچے دیکھیں، شام کو نیم کا تیل اسپرے کریں، اور کیڑے مار دوا سے پہلے چپکنے والے ٹریپ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "cotton_leaf_redding",
+      "crop": "cotton",
+      "label": "Leaf Redding",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Leaf reddening", "ur": "پتے سرخ ہونا" },
+      "summary": {
+        "en": "Reddening is often a sign of nutrient shortage, water stress or root problems rather than an infection.",
+        "ur": "پتوں کا سرخ ہونا اکثر بیماری کے بجائے غذائی کمی، پانی کے دباؤ یا جڑوں کے مسئلے کی علامت ہوتا ہے۔"
+      },
+      "symptoms": {
+        "en": ["Red or purple colour on leaves", "Leaf reddening starts on older leaves", "Plants may be stunted with poor boll load"],
+        "ur": ["پتوں پر سرخ یا جامنی رنگ", "سرخی پرانے پتوں سے شروع ہوتی ہے", "پودے چھوٹے رہ سکتے ہیں اور ٹینڈے کم لگتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Check soil moisture and correct waterlogging or drought", "Take a soil test before adding more fertiliser", "Use a balanced NPK dose and correct magnesium or potassium deficiency if confirmed"],
+        "ur": ["مٹی کی نمی دیکھیں اور پانی جمع ہونے یا خشکی کا مسئلہ درست کریں", "مزید کھاد ڈالنے سے پہلے مٹی کا ٹیسٹ کروائیں", "متوازن این پی کے مقدار استعمال کریں اور میگنیشیم یا پوٹاشیم کی کمی کی تصدیق پر اسے پورا کریں"]
+      },
+      "prevention": {
+        "en": ["Irrigate on schedule and avoid standing water", "Apply fertiliser based on soil test", "Keep roots healthy by avoiding deep cultivation near plants"],
+        "ur": ["وقت پر آبپاشی کریں اور کھیت میں پانی کھڑا نہ ہونے دیں", "مٹی کے ٹیسٹ کے مطابق کھاد ڈالیں", "پودوں کے قریب گہری کاشت سے بچ کر جڑیں صحت مند رکھیں"]
+      },
+      "voice": {
+        "en": "The leaf reddening may be due to nutrient or water stress. Check soil moisture, take a soil test, and use a balanced fertiliser instead of guessing.",
+        "ur": "پتوں کی سرخی غذائی کمی یا پانی کے دباؤ کی وجہ سے ہو سکتی ہے۔ مٹی کی نمی دیکھیں، مٹی کا ٹیسٹ کروائیں، اور اندازے کے بجائے متوازن کھاد استعمال کریں۔"
+      }
+    },
+    {
+      "id": "cotton_leaf_variegation",
+      "crop": "cotton",
+      "label": "Leaf Variegation",
+      "severity": "low",
+      "isHealthy": false,
+      "name": { "en": "Leaf variegation", "ur": "پتوں کی رنگت کا بگاڑ" },
+      "summary": {
+        "en": "Irregular yellow and green patches can be caused by pests, a mild virus, or genetic variation in a few plants.",
+        "ur": "پتوں پر بے ترتیب پیلے اور سبز دھبے کیڑوں، ہلکے وائرس یا چند پودوں کی موروثی خصوصیت کی وجہ سے ہو سکتے ہیں۔"
+      },
+      "symptoms": {
+        "en": ["Mottled yellow-green patches", "Patches may follow leaf veins", "Usually scattered plants rather than the whole field"],
+        "ur": ["پیلے سبز دھبوں کا میل", "دھبے رگوں کے ساتھ ساتھ بھی ہو سکتے ہیں", "عام طور پر پورے کھیت کے بجائے چند پودوں پر"]
+      },
+      "treatment": {
+        "en": ["Mark and watch affected plants for two weeks", "Check for whitefly, thrips and mites on new growth", "Remove plants that show severe stunting or leaf distortion"],
+        "ur": ["متاثرہ پودوں کو نشان زد کر کے دو ہفتے تک دیکھیں", "نئی بڑھوتری پر سفید مکھی، تھرپس اور مائٹس کی جانچ کریں", "جن پودوں میں زیادہ بڑھوتری رکی ہو یا پتے بگڑے ہوں انہیں نکال دیں"]
+      },
+      "prevention": {
+        "en": ["Use certified seed from a reliable source", "Control sucking pests early", "Avoid keeping unknown seed from severely affected plants"],
+        "ur": ["قابل اعتماد ذریعے سے تصدیق شدہ بیج استعمال کریں", "رس چوسنے والے کیڑوں کو شروع میں ہی کنٹرول کریں", "زیادہ متاثرہ پودوں سے حاصل نامعلوم بیج نہ رکھیں"]
+      },
+      "voice": {
+        "en": "Leaf variegation is usually mild. Watch the plants, check new growth for whitefly and thrips, and remove only severely distorted plants.",
+        "ur": "پتوں کی رنگت کا بگاڑ عموماً ہلکا ہوتا ہے۔ پودوں پر نظر رکھیں، نئی بڑھوتری پر سفید مکھی اور تھرپس دیکھیں، اور صرف شدید خراب پودے نکالیں۔"
+      }
+    }
+  ]
+}

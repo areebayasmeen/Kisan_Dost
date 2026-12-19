@@ -1,0 +1,228 @@
+{
+  "diseases": [
+    {
+      "id": "rice_bacterial_leaf_blight",
+      "crop": "rice",
+      "label": "Bacterial Leaf Blight",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Bacterial Leaf Blight", "ur": "بیکٹیریل پتوں کا جھلساؤ" },
+      "summary": {
+        "en": "A bacterial disease that causes yellow, water-soaked streaks along leaf edges and can dry the whole leaf.",
+        "ur": "یہ بیکٹیریا سے ہونے والی بیماری ہے جس میں پتوں کے کناروں پر پیلے، پانی سے بھرے نشان بنتے ہیں اور پورا پتہ سوکھ سکتا ہے۔"
+      },
+      "symptoms": {
+        "en": ["Yellow wavy streaks starting from leaf tips", "Leaves turn grey and dry up", "Milky drops may appear on cut leaves in the morning"],
+        "ur": ["پتے کے سرے سے شروع ہونے والے پیلے لہردار نشان", "پتے سرمئی ہو کر سوکھ جاتے ہیں", "صبح کے وقت کٹے پتوں سے دودھ جیسے قطرے نکل سکتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Remove badly infected leaves and avoid moving water between fields", "Drain the field for a few days and stop extra nitrogen", "Use a copper-based bactericide only if spread is severe and approved locally"],
+        "ur": ["زیادہ متاثرہ پتے ہٹائیں اور پانی کو ایک کھیت سے دوسرے کھیت میں جانے سے روکیں", "کچھ دن کھیت کا پانی نکال دیں اور اضافی نائٹروجن بند کریں", "صرف شدید پھیلاؤ پر اور مقامی طور پر منظور شدہ ہو تو تانبے والی بیکٹیریائی دوا استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Grow resistant rice varieties where available", "Use clean, certified seed", "Avoid excess nitrogen and remove stubble after harvest"],
+        "ur": ["جہاں دستیاب ہوں مزاحمتی اقسام لگائیں", "صاف اور تصدیق شدہ بیج استعمال کریں", "زیادہ نائٹروجن سے بچیں اور کٹائی کے بعد باقیات ہٹائیں"]
+      },
+      "voice": {
+        "en": "Bacterial leaf blight was detected. Remove badly infected leaves, drain the field for a few days, and reduce extra nitrogen.",
+        "ur": "بیکٹیریل پتوں کا جھلساؤ نظر آیا ہے۔ زیادہ متاثرہ پتے ہٹائیں، کچھ دن کھیت کا پانی نکالیں، اور اضافی نائٹروجن کم کریں۔"
+      }
+    },
+    {
+      "id": "rice_brown_spot",
+      "crop": "rice",
+      "label": "Brown Spot",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Brown Spot", "ur": "بھورا دھبہ" },
+      "summary": {
+        "en": "A fungal disease that produces oval brown spots on leaves, often where the soil is nutrient-poor or the crop is stressed.",
+        "ur": "یہ فنگس سے ہونے والی بیماری ہے جس میں پتوں پر بیضوی بھورے دھبے بنتے ہیں۔ یہ اکثر کمزور مٹی یا فصل کے دباؤ میں زیادہ ہوتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Small oval brown spots with a yellow halo", "Spots join and leaves turn yellow or dry", "More common on older leaves"],
+        "ur": ["چھوٹے بیضوی بھورے دھبے جن کے گرد پیلا حلقہ ہو", "دھبے مل کر پتے پیلے یا خشک ہو جاتے ہیں", "پرانے پتوں پر زیادہ نظر آتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Improve nutrition with a balanced fertiliser and correct potassium", "Avoid drought stress at tillering and panicle stages", "If spots are spreading fast, use a recommended fungicide as per label"],
+        "ur": ["متوازن کھاد اور پوٹاشیم درست کر کے غذائیت بہتر کریں", "کلیوں اور بالیوں کے مرحلے پر خشکی نہ ہونے دیں", "اگر دھبے تیزی سے پھیل رہے ہوں تو لیبل کے مطابق تجویز کردہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Use certified seed and treat seed before sowing", "Maintain balanced soil fertility", "Rotate with a non-rice crop where possible"],
+        "ur": ["تصدیق شدہ بیج استعمال کریں اور بوائی سے پہلے بیج کا علاج کریں", "مٹی کی متوازن زرخیزی برقرار رکھیں", "جہاں ممکن ہو چاول کے بعد مختلف فصل لگائیں"]
+      },
+      "voice": {
+        "en": "Brown spot was detected. Improve soil nutrition, avoid drought stress, and use a recommended fungicide only if the spots are spreading quickly.",
+        "ur": "بھورے دھبے کی علامت ملی ہے۔ مٹی کی غذائیت بہتر کریں، خشکی سے بچائیں، اور اگر دھبے تیزی سے پھیلیں تو تجویز کردہ فنگسائڈ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "rice_healthy",
+      "crop": "rice",
+      "label": "Healthy Rice Leaf",
+      "severity": "none",
+      "isHealthy": true,
+      "name": { "en": "Healthy rice leaf", "ur": "صحت مند چاول کا پتہ" },
+      "summary": {
+        "en": "No disease pattern was detected. Rice leaves look healthy in this image.",
+        "ur": "اس تصویر میں بیماری کا کوئی نشان نہیں ملا۔ چاول کے پتے صحت مند لگتے ہیں۔"
+      },
+      "symptoms": {
+        "en": ["Even green colour", "No spots, streaks or ragged edges", "Normal leaf posture"],
+        "ur": ["یکساں سبز رنگ", "دھبے، لکیریں یا کٹے کنارے نہیں", "پتوں کی حالت معمول کے مطابق"]
+      },
+      "treatment": {
+        "en": ["No treatment needed right now", "Maintain normal water level and balanced fertiliser", "Continue weekly field scouting"],
+        "ur": ["اس وقت کسی دوا کی ضرورت نہیں", "پانی کی معمول کی سطح اور متوازن کھاد جاری رکھیں", "ہفتہ وار کھیت کا معائنہ جاری رکھیں"]
+      },
+      "prevention": {
+        "en": ["Scout for leaf folders and planthoppers twice a week", "Avoid excess nitrogen and dense planting", "Keep field bunds clean and manage stubble"],
+        "ur": ["ہفتے میں دو بار پتہ لپیٹنے والے کیڑوں اور پلانٹ ہاپرز کی جانچ کریں", "زیادہ نائٹروجن اور گھنی بوائی سے بچیں", "کھیت کی مینڈیں صاف رکھیں اور باقیات کا انتظام کریں"]
+      },
+      "voice": {
+        "en": "The rice leaf looks healthy. Keep the normal water level, use balanced fertiliser, and scout the field every week.",
+        "ur": "چاول کا پتہ صحت مند لگتا ہے۔ پانی کی معمول کی سطح رکھیں، متوازن کھاد استعمال کریں، اور ہر ہفتے کھیت کا معائنہ کریں۔"
+      }
+    },
+    {
+      "id": "rice_leaf_blast",
+      "crop": "rice",
+      "label": "Leaf Blast",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Leaf Blast", "ur": "پتوں کا بلاسٹ" },
+      "summary": {
+        "en": "A fast-spreading fungal disease with diamond-shaped lesions. It can also attack the neck of the panicle and reduce yield heavily.",
+        "ur": "یہ تیزی سے پھیلنے والی فنگس بیماری ہے جس میں ہیرے کی شکل کے دھبے بنتے ہیں۔ یہ بالی کی گردن پر بھی حملہ کر کے پیداوار بہت کم کر سکتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Spindle or diamond-shaped spots with grey centres", "Dark brown margins around lesions", "Neck rot or broken panicles in severe cases"],
+        "ur": ["تکونی یا ہیرے کی شکل کے دھبے جن کا مرکز سرمئی ہو", "دھبوں کے گرد گہرے بھورے کنارے", "شدید صورت میں بالی کی گردن گل جاتی ہے یا بالی ٹوٹ جاتی ہے"]
+      },
+      "treatment": {
+        "en": ["Remove infected leaves and avoid excess nitrogen", "Keep the field evenly flooded and avoid late evening irrigation", "Apply a recommended blast fungicide at early lesion stage as per label"],
+        "ur": ["متاثرہ پتے ہٹائیں اور اضافی نائٹروجن سے بچیں", "کھیت میں پانی یکساں رکھیں اور دیر شام آبپاشی نہ کریں", "دھبے شروع میں نظر آئیں تو لیبل کے مطابق تجویز کردہ بلاسٹ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Use blast-resistant varieties suited to your area", "Avoid dense planting and excess nitrogen", "Clean stubble and avoid continuous rice cropping"],
+        "ur": ["اپنے علاقے کی بلاسٹ مزاحم اقسام استعمال کریں", "گھنی بوائی اور زیادہ نائٹروجن سے بچیں", "باقیات صاف کریں اور مسلسل چاول کی کاشت سے گریز کریں"]
+      },
+      "voice": {
+        "en": "Leaf blast was detected. Remove infected leaves, reduce excess nitrogen, and use a recommended blast fungicide early if the disease is spreading.",
+        "ur": "پتوں کا بلاسٹ نظر آیا ہے۔ متاثرہ پتے ہٹائیں، اضافی نائٹروجن کم کریں، اور اگر بیماری پھیل رہی ہو تو شروع میں تجویز کردہ بلاسٹ فنگسائڈ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "rice_leaf_scald",
+      "crop": "rice",
+      "label": "Leaf Scald",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Leaf Scald", "ur": "پتوں کا اسکالڈ" },
+      "summary": {
+        "en": "A fungal disease that starts at leaf tips and produces pale, scorched patches with a dark margin.",
+        "ur": "یہ فنگس بیماری پتے کے سرے سے شروع ہوتی ہے اور ہلکے، جلے ہوئے نشان بناتی ہے جن کا کنارہ گہرا ہوتا ہے۔"
+      },
+      "symptoms": {
+        "en": ["Pale yellow to grey patches at leaf tips", "Irregular scorched edges", "Small dark spots near the panicle"],
+        "ur": ["پتے کے سرے پر ہلکے پیلے سے سرمئی نشان", "بے ترتیب جلے ہوئے کنارے", "بالی کے قریب چھوٹے گہرے دھبے"]
+      },
+      "treatment": {
+        "en": ["Remove heavily affected leaves and crop residue", "Avoid excess nitrogen and keep water level stable", "Use a recommended fungicide if symptoms are increasing"],
+        "ur": ["زیادہ متاثرہ پتے اور فصل کی باقیات ہٹائیں", "اضافی نائٹروجن سے بچیں اور پانی کی سطح مستحکم رکھیں", "علامات بڑھ رہی ہوں تو تجویز کردہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Use clean seed from a certified source", "Destroy infected stubble after harvest", "Avoid excess nitrogen and keep field margins clean"],
+        "ur": ["تصدیق شدہ ذریعے سے صاف بیج استعمال کریں", "کٹائی کے بعد متاثرہ باقیات تلف کریں", "اضافی نائٹروجن سے بچیں اور کھیت کے کنارے صاف رکھیں"]
+      },
+      "voice": {
+        "en": "Leaf scald was detected. Remove affected leaves and residue, avoid excess nitrogen, and use a recommended fungicide if the symptoms are increasing.",
+        "ur": "پتوں کا اسکالڈ نظر آیا ہے۔ متاثرہ پتے اور باقیات ہٹائیں، اضافی نائٹروجن سے بچیں، اور علامات بڑھنے پر تجویز کردہ فنگسائڈ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "rice_narrow_brown_leaf_spot",
+      "crop": "rice",
+      "label": "Narrow Brown Leaf Spot",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Narrow Brown Leaf Spot", "ur": "تنگ بھورا دھبہ" },
+      "summary": {
+        "en": "A fungal disease with narrow brown streaks running along the leaf veins, usually worse in nutrient-poor fields.",
+        "ur": "یہ فنگس بیماری پتوں کی رگوں کے ساتھ ساتھ پتلی بھوری لکیریں بناتی ہے اور کمزور کھیتوں میں زیادہ ہوتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Short, narrow brown streaks parallel to veins", "Leaves may turn yellow and dry", "Symptoms mainly on older leaves"],
+        "ur": ["رگوں کے متوازی چھوٹی پتلی بھوری لکیریں", "پتے پیلے ہو کر خشک ہو سکتے ہیں", "علامات زیادہ تر پرانے پتوں پر"]
+      },
+      "treatment": {
+        "en": ["Correct potassium and overall nutrient deficiency", "Remove badly affected leaves", "Use an approved fungicide only if the spots are spreading rapidly"],
+        "ur": ["پوٹاشیم اور مجموعی غذائی کمی درست کریں", "زیادہ متاثرہ پتے ہٹائیں", "صرف تیزی سے پھیلاؤ کی صورت میں منظور شدہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Plant tolerant varieties", "Maintain balanced potassium and nitrogen", "Remove or plough in infected stubble"],
+        "ur": ["برداشت رکھنے والی اقسام لگائیں", "پوٹاشیم اور نائٹروجن کا توازن برقرار رکھیں", "متاثرہ باقیات ہٹائیں یا کھیت میں دبا دیں"]
+      },
+      "voice": {
+        "en": "Narrow brown leaf spot was detected. Correct potassium deficiency, remove badly affected leaves, and use a fungicide only if it is spreading fast.",
+        "ur": "تنگ بھورے دھبے کی علامت ملی ہے۔ پوٹاشیم کی کمی درست کریں، زیادہ متاثرہ پتے ہٹائیں، اور صرف تیزی سے پھیلنے پر فنگسائڈ استعمال کریں۔"
+      }
+    },
+    {
+      "id": "rice_hispa",
+      "crop": "rice",
+      "label": "Rice Hispa",
+      "severity": "medium",
+      "isHealthy": false,
+      "name": { "en": "Rice Hispa", "ur": "چاول کا ہسپا" },
+      "summary": {
+        "en": "Hispa adults scrape the upper leaf surface, leaving white streaks, while larvae tunnel inside the leaf.",
+        "ur": "ہسپا کے بالغ کیڑے پتے کی اوپری سطح کھرچتے ہیں جس سے سفید لکیریں بنتی ہیں جبکہ لاریوے پتے کے اندر سرنگ بناتے ہیں۔"
+      },
+      "symptoms": {
+        "en": ["Parallel white streaks on leaves", "Tiny dark beetle-like adults on young leaves", "Leaf tips may turn brown and dry"],
+        "ur": ["پتوں پر متوازی سفید لکیریں", "نئے پتوں پر چھوٹے گہرے بھونرے نما کیڑے", "پتوں کے سرے بھورے ہو کر خشک ہو سکتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Hand-collect adults and remove leaves with visible larvae", "Avoid excess nitrogen and keep the field evenly watered", "If damage is heavy, use a recommended insecticide as per local advice"],
+        "ur": ["بالغ کیڑے ہاتھ سے جمع کریں اور لاریوے والے پتے ہٹائیں", "اضافی نائٹروجن سے بچیں اور پانی یکساں رکھیں", "نقصان زیادہ ہو تو مقامی ہدایت کے مطابق تجویز کردہ کیڑے مار دوا استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Check young leaves early in the morning", "Keep field margins and bunds clean", "Avoid excess nitrogen that produces soft, tender leaves"],
+        "ur": ["صبح سویرے نئے پتوں کی جانچ کریں", "کھیت کے کنارے اور مینڈیں صاف رکھیں", "زیادہ نائٹروجن سے بچیں جو نرم پتے بناتی ہے"]
+      },
+      "voice": {
+        "en": "Rice hispa damage was detected. Hand-collect the insects, remove leaves with larvae, and avoid excess nitrogen.",
+        "ur": "چاول کے ہسپا کا نقصان نظر آیا ہے۔ کیڑے ہاتھ سے جمع کریں، لاریوے والے پتے ہٹائیں، اور اضافی نائٹروجن سے بچیں۔"
+      }
+    },
+    {
+      "id": "rice_sheath_blight",
+      "crop": "rice",
+      "label": "Sheath Blight",
+      "severity": "high",
+      "isHealthy": false,
+      "name": { "en": "Sheath Blight", "ur": "شیٹھ بلائٹ" },
+      "summary": {
+        "en": "A soil-borne fungal disease that forms oval lesions on the leaf sheath near the waterline and can spread upward.",
+        "ur": "یہ مٹی سے پھیلنے والی فنگس بیماری ہے جو پانی کی سطح کے قریب پتے کی نیچے والی جھلی پر بیضوی دھبے بناتی ہے اور اوپر کی طرف پھیل سکتی ہے۔"
+      },
+      "symptoms": {
+        "en": ["Oval green-grey lesions on the leaf sheath", "Lesions have a dark brown margin", "Plants may lodge or the upper leaves dry"],
+        "ur": ["پتے کی جھلی پر بیضوی سبز سرمئی دھبے", "دھبوں کے گرد گہرا بھورا کنارہ", "پودے گر سکتے ہیں یا اوپر والے پتے خشک ہو سکتے ہیں"]
+      },
+      "treatment": {
+        "en": ["Remove infected sheath material and reduce dense canopy", "Avoid excess nitrogen and keep water level moderate", "Apply an approved fungicide at early lesion stage as per label"],
+        "ur": ["متاثرہ جھلی والا حصہ ہٹائیں اور زیادہ گھنی فصل کم کریں", "اضافی نائٹروجن سے بچیں اور پانی کی سطح مناسب رکھیں", "دھبے شروع میں ہوں تو لیبل کے مطابق منظور شدہ فنگسائڈ استعمال کریں"]
+      },
+      "prevention": {
+        "en": ["Avoid dense planting and heavy nitrogen doses", "Clean stubble and rotate crops where possible", "Use certified seed and tolerant varieties"],
+        "ur": ["گھنی بوائی اور زیادہ نائٹروجن سے بچیں", "باقیات صاف کریں اور جہاں ممکن ہو فصل تبدیل کریں", "تصدیق شدہ بیج اور برداشت رکھنے والی اقسام استعمال کریں"]
+      },
+      "voice": {
+        "en": "Sheath blight was detected. Remove infected material, avoid dense canopy and excess nitrogen, and use an approved fungicide early if needed.",
+        "ur": "شیٹھ بلائٹ نظر آیا ہے۔ متاثرہ حصے ہٹائیں، گھنی فصل اور اضافی نائٹروجن سے بچیں، اور ضرورت ہو تو شروع میں منظور شدہ فنگسائڈ استعمال کریں۔"
+      }
+    }
+  ]
+}
